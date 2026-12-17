@@ -57,5 +57,22 @@
 {"id": "train-56", "expected": [["도학"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values"]},
 {"id": "train-57", "expected": [["전인교육"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values"]},
 {"id": "train-58", "expected": [["1971년 12월 31일"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
-{"id": "train-59", "expected": [["학습 플랫폼"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]}
+{"id": "train-59", "expected": [["학습 플랫폼"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
+{"id": "train-60", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-61", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-62", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-63", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-64", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-65", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-66", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-67", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-68", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-69", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-70", "expected": [["백목련"], ["익산대로 460"]], "sources": ["wku-symbols", "wku-location"], "abstain": false, "fact_sources": ["wku-symbols", "wku-location"]},
+{"id": "train-71", "expected": [["은행나무"], ["https://intra.wku.ac.kr/"]], "sources": ["wku-symbols", "wku-services"], "abstain": false, "fact_sources": ["wku-symbols", "wku-services"]},
+{"id": "train-72", "expected": [["원불교"], ["1951"]], "sources": ["wku-values", "wku-history"], "abstain": false, "fact_sources": ["wku-values", "wku-history"]},
+{"id": "train-73", "expected": [["https://lxp.wku.ac.kr/"], ["1953"]], "sources": ["wku-services", "wku-history"], "abstain": false, "fact_sources": ["wku-services", "wku-history"]},
+{"id": "train-75", "expected": [["봉황"], ["1951"]], "sources": ["wku-symbols", "wku-history"], "abstain": false, "fact_sources": ["wku-symbols", "wku-history"]},
+{"id": "train-76", "expected": [["063-850-5114"], ["원불교"]], "sources": ["wku-location", "wku-values"], "abstain": false, "fact_sources": ["wku-location", "wku-values"]},
+{"id": "train-77", "expected": [["백목련"], ["1967"]], "sources": ["wku-symbols", "wku-history"], "abstain": false, "fact_sources": ["wku-symbols", "wku-history"]}
 ]
