@@ -74,5 +74,13 @@
 {"id": "train-73", "expected": [["https://lxp.wku.ac.kr/"], ["1953"]], "sources": ["wku-services", "wku-history"], "abstain": false, "fact_sources": ["wku-services", "wku-history"]},
 {"id": "train-75", "expected": [["봉황"], ["1951"]], "sources": ["wku-symbols", "wku-history"], "abstain": false, "fact_sources": ["wku-symbols", "wku-history"]},
 {"id": "train-76", "expected": [["063-850-5114"], ["원불교"]], "sources": ["wku-location", "wku-values"], "abstain": false, "fact_sources": ["wku-location", "wku-values"]},
-{"id": "train-77", "expected": [["백목련"], ["1967"]], "sources": ["wku-symbols", "wku-history"], "abstain": false, "fact_sources": ["wku-symbols", "wku-history"]}
+{"id": "train-77", "expected": [["백목련"], ["1967"]], "sources": ["wku-symbols", "wku-history"], "abstain": false, "fact_sources": ["wku-symbols", "wku-history"]},
+{"id": "train-86", "expected": [["1951"], ["지덕겸수"], ["063-850-5114"]], "sources": ["wku-history", "wku-values", "wku-location"], "abstain": false, "fact_sources": ["wku-history", "wku-values", "wku-location"]},
+{"id": "train-87", "expected": [["백목련"], ["덕성함양"]], "sources": ["wku-symbols", "wku-values"], "abstain": false, "fact_sources": ["wku-symbols", "wku-values"]},
+{"id": "train-88", "expected": [["https://intra.wku.ac.kr/"], ["1967"]], "sources": ["wku-services", "wku-history"], "abstain": false, "fact_sources": ["wku-services", "wku-history"]},
+{"id": "train-89", "expected": [["황금색"], ["063-850-5114"], ["https://www.wku.ac.kr/"]], "sources": ["wku-symbols", "wku-location", "wku-services"], "abstain": false, "fact_sources": ["wku-symbols", "wku-location", "wku-services"]},
+{"id": "train-90", "expected": [["익산대로 460"], ["원불교"]], "sources": ["wku-location", "wku-values"], "abstain": false, "fact_sources": ["wku-location", "wku-values"]},
+{"id": "train-91", "expected": [["1953"], ["백목련"]], "sources": ["wku-history", "wku-symbols"], "abstain": false, "fact_sources": ["wku-history", "wku-symbols"]},
+{"id": "train-92", "expected": [["https://lxp.wku.ac.kr/"], ["황금색"]], "sources": ["wku-services", "wku-symbols"], "abstain": false, "fact_sources": ["wku-services", "wku-symbols"]},
+{"id": "train-93", "expected": [["063-850-5114"], ["1951"]], "sources": ["wku-location", "wku-history"], "abstain": false, "fact_sources": ["wku-location", "wku-history"]}
 ]

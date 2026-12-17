@@ -74,5 +74,13 @@
 {"id": "train-73", "category": "composite", "question": "원광대학교 홈페이지의 WAFFLE-i 주소와 원광대학 설립 연도를 각각 알려 주세요."},
 {"id": "train-75", "category": "composite", "question": "원광대학교 상징물인 교조와 원광초급대학의 설립 연도를 각각 답해 주세요."},
 {"id": "train-76", "category": "composite", "question": "원광대학교 대표전화와 건학정신의 바탕이 된 종교를 각각 적어 주세요."},
-{"id": "train-77", "category": "composite", "question": "원광대학교 상징물의 교화와 대학원 석사과정 설치 연도를 각각 알려 주세요."}
+{"id": "train-77", "category": "composite", "question": "원광대학교 상징물의 교화와 대학원 석사과정 설치 연도를 각각 알려 주세요."},
+{"id": "train-86", "category": "composite", "question": "원광대학교 연혁의 원광초급대학 설립 연도, 교훈의 하나인 도의실천과 짝을 이루는 다른 교훈, 그리고 대표전화를 차례로 적어 주세요."},
+{"id": "train-87", "category": "composite", "question": "원광대학교 상징물인 교화의 이름과 교육목표 중 학술탐구와 사회봉사 외 나머지 항목을 각각 적어 주세요."},
+{"id": "train-88", "category": "composite", "question": "원광대학교 웹정보서비스 주소와 대학원 석사과정이 설치된 연도를 각 항목으로 답해 주세요."},
+{"id": "train-89", "category": "composite", "question": "원광대학교 상징물인 교색과 학교 대표전화 및 공식 홈페이지 주소를 각각 기록해 주세요."},
+{"id": "train-90", "category": "composite", "question": "원광대학교 소재지의 도로명과 건물번호, 건학정신이 바탕으로 삼은 종교를 각각 적어 주세요."},
+{"id": "train-91", "category": "composite", "question": "원광대학교 초기 연혁의 원광대학 설립 연도와 학교 상징물인 교화를 순서대로 알려 주세요."},
+{"id": "train-92", "category": "composite", "question": "원광대학교 홈페이지가 연결하는 WAFFLE-i의 주소와 상징물인 교색을 각각 기록해 주세요."},
+{"id": "train-93", "category": "composite", "question": "원광대학교 대표전화와 연혁 속 원광초급대학이 설립된 해를 따로 적어 주세요."}
 ]
